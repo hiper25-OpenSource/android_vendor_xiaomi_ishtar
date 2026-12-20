@@ -831,7 +831,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/ishtar/proprietary/odm/etc/display/qdcm_calib_data_xiaomi_42_02_0a_cmd_mode_dsc_dsi_panel.json:$(TARGET_COPY_OUT_ODM)/etc/display/qdcm_calib_data_xiaomi_42_02_0a_cmd_mode_dsc_dsi_panel.json \
     vendor/xiaomi/ishtar/proprietary/odm/etc/init/init.vl53l5.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.vl53l5.rc \
     vendor/xiaomi/ishtar/proprietary/odm/etc/init/vendor.qti.camera.provider-service_64.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.qti.camera.provider-service_64.rc \
-    vendor/xiaomi/ishtar/proprietary/odm/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_ODM)/etc/libnfc-nci.conf \
+    vendor/xiaomi/ishtar/proprietary/odm/etc/libnfc-nci-st.conf:$(TARGET_COPY_OUT_ODM)/etc/libnfc-nci-st.conf \
     vendor/xiaomi/ishtar/proprietary/odm/etc/mdss_dsi_m1_42_02_0a_dsc_cmd_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/mdss_dsi_m1_42_02_0a_dsc_cmd_mi.xml \
     vendor/xiaomi/ishtar/proprietary/odm/etc/sensors/config/ak991x_dri_0.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/ak991x_dri_0.json \
     vendor/xiaomi/ishtar/proprietary/odm/etc/sensors/config/chre_dynamic_sensors.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/chre_dynamic_sensors.json \
