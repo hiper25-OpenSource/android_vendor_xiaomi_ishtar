@@ -1507,7 +1507,6 @@ PRODUCT_PACKAGES += \
     libxmi_high_dynamic_range_cdsp \
     libxmi_slow_motion_mein \
     libxmi_slow_motion_triger \
-    sqlite3_odm \
     subwaystate.hal \
     vendor.qti.hardware.camera.aon-service-impl \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \

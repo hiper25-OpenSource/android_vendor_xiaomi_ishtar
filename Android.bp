@@ -9573,7 +9573,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libshadowhook",
                 "libprotobuf-cpp-full-3.9.1-vendorcompat",
-                "sqlite3_odm",
+                "libsqlite",
                 "com.xiaomi.drivermqs",
                 "libc++",
                 "libc",
@@ -14910,31 +14910,6 @@ cc_prebuilt_library_shared {
                 "libm",
                 "libdl",
                 "libc",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "sqlite3_odm",
-    stem: "sqlite3",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/lib64/sqlite3.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
             ],
         },
     },
